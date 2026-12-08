@@ -703,3 +703,44 @@ section h2 {
         scroll-behavior: auto !important;
     }
 }
+
+/* =========================
+   ACCESSIBILITY IMPROVEMENTS
+========================= */
+
+/* Keyboard navigation focus */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #a855f7;
+    outline-offset: 4px;
+}
+
+/* Smooth scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Better button interaction */
+
+button {
+    cursor: pointer;
+}
+
+/* Respect reduced motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
